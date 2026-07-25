@@ -1,0 +1,47 @@
+.navbar-logo{
+    height: 100px;
+    width: 350px;
+    padding: 20px;
+    margin-left: 12%;
+    position: absolute;
+    bottom: 350px;
+}
+#color-w{
+    color: white;
+}
+.navbar-menu{
+    position: absolute;
+    bottom: 365px;
+    margin-left: 38%;
+}
+.navbar-menu > ul > li{
+    font-weight: 700;
+    padding: 10px;
+    color: white;
+}
+.navbar-menu > ul > li :hover{
+    text-decoration: underline;
+    color: red;
+}
+.home-img{
+    width: 100%;
+    position: relative;
+    filter: brightness(70%);
+}
+.home-img-red-icon{
+    height: 450px;
+    width: 250px;
+    transform: rotate(-40deg);
+    background-color: red;
+    position: absolute;
+    top: 0px;
+    left: -200px;
+}
+.home-car-img{
+    position: absolute;
+    top: 300px;
+    right: 150px;
+    height: 200px;
+    background-color: #9A989E;
+    border: 2px solid white; 
+}
