@@ -7,7 +7,6 @@ const Header = () => {
   return (
     <>
       <div>
-        <img src="/home-img" alt="" className='home-img' />
         <div className="home-img-red-icon"></div>
         <nav class="navbar navbar-expand-lg bg-body-tertiary">
           <div class="container-fluid">
@@ -43,7 +42,6 @@ const Header = () => {
             </div>
           </div>
         </nav>
-        <img src="home-car-img.png" alt="" className='home-car-img' />
       </div>
 
 

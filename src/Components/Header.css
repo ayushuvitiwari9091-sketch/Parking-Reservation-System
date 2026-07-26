@@ -4,14 +4,15 @@
     padding: 20px;
     margin-left: 12%;
     position: absolute;
-    bottom: 350px;
+    top: 30px;
+    background-color: red;
 }
 #color-w{
-    color: white;
+    color: black;
 }
 .navbar-menu{
     position: absolute;
-    bottom: 365px;
+    top: 40px;
     margin-left: 38%;
 }
 .navbar-menu > ul > li{
@@ -23,11 +24,6 @@
     text-decoration: underline;
     color: red;
 }
-.home-img{
-    width: 100%;
-    position: relative;
-    filter: brightness(70%);
-}
 .home-img-red-icon{
     height: 450px;
     width: 250px;
@@ -36,12 +32,4 @@
     position: absolute;
     top: 0px;
     left: -200px;
-}
-.home-car-img{
-    position: absolute;
-    top: 300px;
-    right: 150px;
-    height: 200px;
-    background-color: #9A989E;
-    border: 2px solid white; 
 }
