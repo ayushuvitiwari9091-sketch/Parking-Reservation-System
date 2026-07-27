@@ -1,0 +1,153 @@
+.home-img {
+    width: 100%;
+    position: relative;
+    filter: brightness(70%);
+    top: -28px;
+}
+
+.home-car-img {
+    position: absolute;
+    top: 300px;
+    right: 150px;
+    height: 200px;
+    background-color: #9A989E;
+    border: 2px solid white;
+}
+
+.home-img-red-icon {
+    height: 450px;
+    width: 250px;
+    transform: rotate(-40deg);
+    background-color: red;
+    position: absolute;
+    top: -20px;
+    left: -200px;
+}
+
+.booking {
+    height: 150px;
+    width: 100%;
+    border: 1px solid #DADADA;
+    color: #414947;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.booking h1 {
+    font-weight: 800;
+    font-size: 50px;
+}
+
+.convenience-Booking {
+    color: #414947;
+    padding: 40px;
+    padding: 50px 210px;
+    font-size: 20px;
+    line-height: 1.5;
+    border-bottom: 1px solid #DADADA;
+    margin-bottom: 50px;
+}
+
+.convenience-Booking h2 {
+    font-weight: 800;
+    font-size: 34px;
+}
+
+.requsting-info-btn {
+    border: none;
+    padding: 8px 20px;
+    margin-top: 20px;
+    color: white;
+    background-color: #414947;
+    transition: .4s;
+}
+
+.requsting-info-btn:hover {
+    background-color: rgb(220, 25, 25);
+}
+
+.Park-spot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    color: #414947;
+    margin-bottom: 50px;
+    font-size: 20px;
+    line-height: 1.5;
+    border-bottom: 1px solid #DADADA;
+    padding-bottom: 50px;
+}
+
+.home-img-left {
+    height: 370px;
+    width: auto;
+    overflow: hidden;
+}
+
+.home-img-left img {
+    height: 370px;
+    width: auto;
+    transition: .6s;
+}
+
+.home-img-left img:hover {
+    transform: scale(1.08);
+}
+
+.Park-spot h2 {
+    font-weight: 800;
+    font-size: 34px;
+}
+
+.Maximum-occupancy{
+    padding: 0 185px;
+    color: #414947;
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 50px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #DADADA;
+}
+
+.Maximum-occupancy h2 {
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.chaced{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #DADADA;
+}
+
+.chaced-div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.chaced-div img{
+    height: 190px;
+    width: auto;
+}
+
+.p-bottom{
+    margin-bottom: 60px;
+}
+
+.m-service-b{
+    margin-bottom: 150px;
+}
+
+.FirmBase-b{
+    margin-bottom: 90px;
+}
+
+.p-web-b{
+    margin-bottom: 50px;
+}

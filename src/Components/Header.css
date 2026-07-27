@@ -4,32 +4,27 @@
     padding: 20px;
     margin-left: 12%;
     position: absolute;
-    top: 30px;
-    background-color: red;
+    top: 15px;
+    z-index: 2;
 }
 #color-w{
-    color: black;
+    color: white;
 }
 .navbar-menu{
     position: absolute;
     top: 40px;
     margin-left: 38%;
+    z-index: 2;
 }
 .navbar-menu > ul > li{
     font-weight: 700;
     padding: 10px;
     color: white;
+    cursor: pointer;
+    transition: .6s ease;
+    border-radius: 30px;
 }
-.navbar-menu > ul > li :hover{
-    text-decoration: underline;
-    color: red;
-}
-.home-img-red-icon{
-    height: 450px;
-    width: 250px;
-    transform: rotate(-40deg);
+.navbar-menu > ul > li:hover{
     background-color: red;
-    position: absolute;
-    top: 0px;
-    left: -200px;
+    transform: scale(0.9);
 }
