@@ -1,13 +1,15 @@
-import React from 'react'
+import React from "react";
 import { FaComment } from "react-icons/fa";
 import { FaArrowRight } from "react-icons/fa6";
 import Footer from './Components/Footer';
 import './CSS/Home.css'
+import Header from "./Components/Header";
 
 const Home = () => {
   return (
     <>
-      <img src="/home-img" alt="" className='home-img' />
+    <Header/>
+      <img src="/public/home-img.jpeg" alt="" className='home-img' />
       <div className="home-img-red-icon"></div>
 
       <img src="home-car-img.png" alt="" className='home-car-img' />

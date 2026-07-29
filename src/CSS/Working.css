@@ -1,0 +1,22 @@
+.working-home-img{
+    margin-top: -26px;
+    position: relative;
+    filter: brightness(80%);
+    width: 100%;
+}
+.working-to-work{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    width: 100%;
+    font-size: 45px;
+    font-weight: 700;
+    color: #414947;
+    background-color: white;
+    border: 1px solid #DADADA;
+}
+.working-hero-home{
+    background-color: #F2F2F2;
+    height: 150vh;
+}

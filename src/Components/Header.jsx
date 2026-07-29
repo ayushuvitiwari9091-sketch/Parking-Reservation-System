@@ -17,10 +17,10 @@ const Header = () => {
             <div class="collapse navbar-collapse" id="navbarNav" className='navbar-menu'>
               <ul class="navbar-nav">
                 <li class="nav-item">
-                  <a class="nav-link active" aria-current="page" href="#" id='color-w'>ABOUT US</a>
+                  <a class="nav-link active" aria-current="page" href="About" id='color-w'>ABOUT US</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="#" id='color-w'>WORKING AT</a>
+                  <a class="nav-link" href="Working" id='color-w'>WORKING AT</a>
                 </li>
                 <li class="nav-item">
                   <a class="nav-link" href="#" id='color-w'>SOLUTIONS</a>
