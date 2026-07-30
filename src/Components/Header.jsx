@@ -23,7 +23,7 @@ const Header = () => {
                   <a class="nav-link" href="Working" id='color-w'>WORKING AT</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="#" id='color-w'>SOLUTIONS</a>
+                  <a class="nav-link" href="SOLUTIONS" id='color-w'>SOLUTIONS</a>
                 </li>
                 <li class="nav-item">
                   <a class="nav-link" aria-disabled="true" id='color-w'>HARDWARE</a>

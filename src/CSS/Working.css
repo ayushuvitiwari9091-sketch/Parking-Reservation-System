@@ -1,10 +1,11 @@
-.working-home-img{
+.working-home-img {
     margin-top: -26px;
     position: relative;
     filter: brightness(80%);
     width: 100%;
 }
-.working-to-work{
+
+.working-to-work {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -16,7 +17,83 @@
     background-color: white;
     border: 1px solid #DADADA;
 }
-.working-hero-home{
+
+.working-hero-home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     background-color: #F2F2F2;
-    height: 150vh;
+    height: 520vh;
+}
+
+.working-hero-text {
+    background-color: white;
+    margin-top: 50px;
+    padding: 50px;
+    color: #414947;
+    width: 60%;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.working-hero-text h2 {
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+.Vacancies-btn {
+    padding: 5px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: #414947;
+    color: white;
+    transition: .2s;
+}
+
+.Vacancies-btn:hover {
+    background-color: #313433;
+}
+
+.cards {
+    display: flex;
+    width: 912px;
+    margin-top: 30px;
+    cursor: pointer;
+    gap: 50px;
+}
+
+.card-img img {
+    width: 330px;
+}
+
+.cart-text {
+    background-color: white;
+    margin-left: -30px;
+    padding-left: 20px;
+    border-bottom: 5px solid red;
+}
+
+.cart-text h2 {
+    margin-top: 10px;
+    font-weight: 800;
+    color: rgb(223, 40, 40);
+}
+
+.cart-text h2:hover {
+    color: red;
+}
+
+.cart-text p{
+    color: #374140;
+    font-size: 21px;
+}
+
+.readmore-btn{
+    text-decoration: none;
+    color: #BEC4D5;
+}
+.readmore-btn:hover{
+    color: red;
 }

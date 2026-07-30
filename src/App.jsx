@@ -7,11 +7,12 @@ import Working from './Working';
 const App = () => {
   return (
     <>
-    <Router>
+    <Router> 
       <Routes>
         <Route  path='/' element= {<Home/>} />
         <Route  path='/about' element= {<About/>} />
         <Route  path='/Working' element= {<Working/>} />
+        <Route  path='/SOLUTIONS' element= {<Home/>} />
       </Routes>
     </Router>
     </>
