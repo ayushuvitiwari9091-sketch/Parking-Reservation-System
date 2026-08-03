@@ -5,6 +5,7 @@ import { BrowserRouter as Router , Routes,Route } from 'react-router-dom';
 import About from './About';
 import Working from './Working';
 import Solutions from './Solutions'
+import Hardware from './Hardware'
 const App = () => {
   return (
     <>
@@ -14,6 +15,7 @@ const App = () => {
         <Route  path='/about' element= {<About/>} />
         <Route  path='/Working' element= {<Working/>} />
         <Route  path='/Solutions' element= {<Solutions/>} />
+        <Route  path='/Hardware' element= {<Hardware/>} />
       </Routes>
     </Router>
     </>

@@ -8,7 +8,7 @@ const Working = () => {
   return (
     <>
       <Header />
-      <img src="/public/cached (18).jpeg" alt="" className='working-home-img' />
+      <img src="/public/images/cached (18).jpeg" alt="" className='working-home-img' />
 
       <div className="working-hero-home">
 
@@ -42,7 +42,7 @@ const Working = () => {
 
           <div className="card-img">
 
-            <img src="/public/cached (16).jpeg" alt="" />
+            <img src="/public/images/cached (16).jpeg" alt="" />
 
           </div>
 
@@ -64,7 +64,7 @@ const Working = () => {
 
           <div className="card-img">
 
-            <img src="/public/C.jpeg" alt="" />
+            <img src="/public/images/C.jpeg" alt="" />
 
           </div>
 
@@ -87,7 +87,7 @@ const Working = () => {
 
           <div className="card-img">
 
-            <img src="/public/cached (15).jpeg" alt="" />
+            <img src="/public/images/cached (15).jpeg" alt="" />
 
           </div>
 
@@ -110,7 +110,7 @@ const Working = () => {
 
           <div className="card-img">
 
-            <img src="/public/cached (11).jpeg" alt="" />
+            <img src="/public/images/cached (11).jpeg" alt="" />
 
           </div>
 
@@ -133,7 +133,7 @@ const Working = () => {
 
           <div className="card-img">
 
-            <img src="/public/cached (14).jpeg" alt="" />
+            <img src="/public/images/cached (14).jpeg" alt="" />
 
           </div>
 
@@ -156,7 +156,7 @@ const Working = () => {
 
           <div className="card-img">
 
-            <img src="/public/cached (10).jpeg" alt="" />
+            <img src="/public/images/cached (10).jpeg" alt="" />
 
           </div>
 
@@ -179,7 +179,7 @@ const Working = () => {
 
           <div className="card-img">
 
-            <img src="/public/cached (17).jpeg" alt="" />
+            <img src="/public/images/cached (17).jpeg" alt="" />
 
           </div>
 
@@ -202,7 +202,7 @@ const Working = () => {
 
           <div className="card-img">
 
-            <img src="/public/cached (13).jpeg" alt="" />
+            <img src="/public/images/cached (13).jpeg" alt="" />
 
           </div>
 
@@ -225,7 +225,7 @@ const Working = () => {
 
           <div className="card-img">
 
-            <img src="/public/cached (12).jpeg" alt="" />
+            <img src="/public/images/cached (12).jpeg" alt="" />
 
           </div>
 

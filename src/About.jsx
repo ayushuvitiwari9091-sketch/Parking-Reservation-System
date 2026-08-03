@@ -7,7 +7,7 @@ const About = () => {
   return (
     <>
     <Header />
-    <img src="/public/cached (19).jpeg" alt="" className='About-home-img' />
+    <img src="/public/images/cached (19).jpeg" alt="" className='About-home-img' />
     <div className="about-text">
       <div>About Us</div>
     </div>

@@ -9,7 +9,7 @@ const Header = () => {
       <div>
         <nav class="navbar navbar-expand-lg bg-body-tertiary">
           <div class="container-fluid">
-            <img src="logo@2x.png" alt="" className='navbar-logo' />
+            <img src="/public/images/logo@2x.png" alt="" className='navbar-logo' />
             <a class="navbar-brand" href="#"></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
               <span class="navbar-toggler-icon"></span>
@@ -26,7 +26,7 @@ const Header = () => {
                   <a class="nav-link" href="Solutions" id='color-w'>SOLUTIONS</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" aria-disabled="true" id='color-w'>HARDWARE</a>
+                  <a class="nav-link" href="Hardware" id='color-w'>HARDWARE</a>
                 </li>
                 <li class="nav-item">
                   <a class="nav-link" aria-disabled="true" id='color-w'>SOFTWARE</a>

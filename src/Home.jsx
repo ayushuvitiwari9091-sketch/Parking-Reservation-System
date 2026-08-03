@@ -9,10 +9,10 @@ const Home = () => {
   return (
     <>
     <Header/>
-      <img src="/public/home-img.jpeg" alt="" className='home-img' />
+      <img src="/public/images/home-img.jpeg" alt="" className='home-img' />
       <div className="home-img-red-icon"></div>
 
-      <img src="home-car-img.png" alt="" className='home-car-img' />
+      <img src="/public/images/home-car-img.png" alt="" className='home-car-img' />
       <div className="booking"> <h1>Booking</h1></div>
 
       <div className="convenience-Booking">
@@ -24,7 +24,7 @@ const Home = () => {
 
       <div className="Park-spot">
         <div className="home-img-left">
-          <img src="/public/parkspot.jpg" alt="" />
+          <img src="/public/images/parkspot.jpg" alt="" />
         </div>
 
 
@@ -45,7 +45,7 @@ const Home = () => {
 
 
         <div className="home-img-left">
-          <img src="/public/laptop.jpg" alt="" />
+          <img src="/public/images/laptop.jpg" alt="" />
         </div>
 
       </div>
@@ -57,34 +57,34 @@ const Home = () => {
 
       <div className="chaced">
         <div className="chaced-div">
-          <img src="/public/cached.jpeg" alt="" />
+          <img src="/public/images/cached.jpeg" alt="" />
           <p>ParkBee</p>
         </div>
 
         <div className="chaced-div">
-          <img src="/public/cached (1).jpeg" alt="" />
+          <img src="/public/images/cached (1).jpeg" alt="" />
           <p>My Way</p>
         </div>
 
         <div className="chaced-div">
-          <img src="/public/cached (2).jpeg" alt="" />
+          <img src="/public/images/cached (2).jpeg" alt="" />
           <p>Mobypark</p>
         </div>
 
         <div className="chaced-div">
-          <img src="/public/cached (3).jpeg" alt="" />
+          <img src="/public/images/cached (3).jpeg" alt="" />
           <p>Mobian</p>
         </div>
 
         <div className="chaced-div">
-          <img src="/public/cached (4).jpeg" alt="" />
+          <img src="/public/images/cached (4).jpeg" alt="" />
           <p>OPnGO</p>
         </div>
       </div>
 
       <div className="Park-spot">
         <div className="home-img-left">
-          <img src="/public/holding ipad mobypark.jpg" alt="" />
+          <img src="/public/images/holding ipad mobypark.jpg" alt="" />
         </div>
 
 
@@ -105,14 +105,14 @@ const Home = () => {
 
 
         <div className="home-img-left">
-          <img src="/public/laptop RAI Amsterdam.jpg" alt="" />
+          <img src="/public/images/laptop RAI Amsterdam.jpg" alt="" />
         </div>
 
       </div>
 
       <div className="Park-spot">
         <div className="home-img-left">
-          <img src="/public/Holding Ipad firmbase def.jpg" alt="" />
+          <img src="/public/images/Holding Ipad firmbase def.jpg" alt="" />
         </div>
 
 
@@ -133,7 +133,7 @@ const Home = () => {
 
 
         <div className="home-img-left">
-          <img src="/public/laptop EHV airport.jpg" alt="" />
+          <img src="/public/images/laptop EHV airport.jpg" alt="" />
         </div>
 
       </div>
@@ -145,23 +145,23 @@ const Home = () => {
 
       <div className="chaced">
         <div className="chaced-div">
-          <img src="/public/cached (5).jpeg" alt="" />
+          <img src="/public/images/cached (5).jpeg" alt="" />
         </div>
 
         <div className="chaced-div">
-          <img src="/public/cached (6).jpeg" alt="" />
+          <img src="/public/images/cached (6).jpeg" alt="" />
         </div>
 
         <div className="chaced-div">
-          <img src="/public/cached (7).jpeg" alt="" />
+          <img src="/public/images/cached (7).jpeg" alt="" />
         </div>
 
         <div className="chaced-div">
-          <img src="/public/cached (8).jpeg" alt="" />
+          <img src="/public/images/cached (8).jpeg" alt="" />
         </div>
 
         <div className="chaced-div">
-          <img src="/public/cached (9).jpeg" alt="" />
+          <img src="/public/images/cached (9).jpeg" alt="" />
         </div>
       </div>
 
