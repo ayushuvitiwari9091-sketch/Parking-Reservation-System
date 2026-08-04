@@ -1,19 +1,30 @@
-.Solutions-home-img{
+.Hardware-home-img {
     width: 100%;
     position: relative;
     margin-top: -26px;
     filter: brightness(80%);
 }
-.Solutions-text{
+
+.home-img-red-icon {
+    height: 450px;
+    width: 250px;
+    transform: rotate(-40deg);
+    background-color: red;
+    position: absolute;
+    top: -20px;
+    left: -200px;
+}
+
+.Solutions-text {
     position: absolute;
     top: 160px;
-    left: 34%;
+    left: 41%;
     font-size: 60px;
     font-weight: bold;
     color: white;
 }
 
-.Solution-hero{
+.Solution-hero {
     height: 250vh;
     background-color: #F2F2F2;
     display: flex;
@@ -21,53 +32,54 @@
     margin-top: 50px;
 }
 
-.solution-left-menu{
+.solution-left-menu {
     display: flex;
     flex-direction: column;
     margin-top: 80px;
 }
-.solution-left-div{
+
+.solution-left-div {
     border-top: 1px solid #DADADA;
     border-left: 1px solid #DADADA;
     border-right: 1px solid #DADADA;
     font-size: 18px;
     color: #374140;
-    padding: 6px 20px;
-    padding-right: 30px;
+    padding: 6px 10px;
+    padding-right: 20px;
     background-color: white;
 }
-.solution-left-div:hover{
+
+.solution-left-div:hover {
     color: red;
 }
 
-.last-div{
+.last-div {
     border-bottom: 1px solid #DADADA;
 }
 
-.solution-cards{
-    width: 70%;
+.solution-cards {
+    width: 60%;
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(3, 1fr);
     margin-top: 80px;
 }
 
-.solution-right-cards{
-    border: 5px solid white;
-    height: 370px;
-    width: 220px;
+.solution-right-cards {
+    border: 20px solid white;
+    height: 400px;
+    width: 290px;
     margin-left: 20px;
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
     cursor: pointer;
 }
-
-.solution-card-img{
+.solution-card-img {
     background-color: #9A989E;
-    width: 210px;
-    height: 220px;
+    width: 250px;
+    height: 260px;
 }
 
-.solution-card-text{
+.solution-card-text {
     display: flex;
     justify-content: space-between;
     padding: 10px;

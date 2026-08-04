@@ -28,8 +28,8 @@ const Header = () => {
                 <li class="nav-item">
                   <a class="nav-link" href="Hardware" id='color-w'>HARDWARE</a>
                 </li>
-                <li class="nav-item">
-                  <a class="nav-link" aria-disabled="true" id='color-w'>SOFTWARE</a>
+               <li class="nav-item">
+                  <a class="nav-link" href="Software" id='color-w'>SOFTWARE</a>
                 </li>
                 <li class="nav-item">
                   <a class="nav-link" aria-disabled="true" id='color-w'>CONTACT</a>

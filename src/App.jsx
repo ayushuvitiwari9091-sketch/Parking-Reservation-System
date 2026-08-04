@@ -6,6 +6,7 @@ import About from './About';
 import Working from './Working';
 import Solutions from './Solutions'
 import Hardware from './Hardware'
+import Software from './Software'
 const App = () => {
   return (
     <>
@@ -16,6 +17,7 @@ const App = () => {
         <Route  path='/Working' element= {<Working/>} />
         <Route  path='/Solutions' element= {<Solutions/>} />
         <Route  path='/Hardware' element= {<Hardware/>} />
+        <Route  path='/Software' element= {<Software/>} />
       </Routes>
     </Router>
     </>

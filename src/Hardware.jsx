@@ -1,5 +1,5 @@
 import React from 'react'
-import './CSS/Solutions.css';
+import './CSS/Hardware.css';
 import Header from './Components/Header'
 import Footer from './Components/Footer'
 import { FaArrowRightLong } from "react-icons/fa6";
@@ -9,11 +9,13 @@ const Hardware = () => {
         <>
             <Header />
 
-            <img src="/public/IMAGES/30" alt="" className='Solutions-home-img' />
+            <img src="/public/IMAGES/hardware home.jpeg" alt="" className='Hardware-home-img' />
+
+            <div className="home-img-red-icon"></div>
 
             <div className="Solutions-text">
 
-                <div>Parking Solutions</div>
+                <div>Hardware</div>
 
             </div>
 
@@ -21,33 +23,29 @@ const Hardware = () => {
 
                 <div className="solution-left-menu">
 
-                    <div className="solution-left-div">Off-street parking</div>
+                    <div className="solution-left-div">IP2 XPERIENCE in | out | <br /> cashless</div>
 
-                    <div className="solution-left-div">Booking</div>
+                    <div className="solution-left-div">IP2 STANDARD in | out | cashless | <br /> truck</div>
 
-                    <div className="solution-left-div">Subscription <br /> Management</div>
+                    <div className="solution-left-div">IP2 COMPACT in | out | <br /> access</div>
 
-                    <div className="solution-left-div">License plate recognition</div>
+                    <div className="solution-left-div">IP BARRIER Gate AS</div>
 
-                    <div className="solution-left-div">Mobile parking providers</div>
+                    <div className="solution-left-div">IP BARRIER Gate S</div>
 
-                    <div className="solution-left-div">Corporate parking</div>
+                    <div className="solution-left-div">IP Pay</div>
 
-                    <div className="solution-left-div">IP Charging EV charging</div>
+                    <div className="solution-left-div">IP2 ACCESS complete</div>
 
-                    <div className="solution-left-div">ControlBase</div>
+                    <div className="solution-left-div">IP2 ACCESS standard</div>
 
-                    <div className="solution-left-div">Intercom</div>
+                    <div className="solution-left-div">IP2 ACCESS small</div>
 
-                    <div className="solution-left-div">Guidance</div>
+                    <div className="solution-left-div">IP ACCESS control</div>
 
-                    <div className="solution-left-div">Payment systems</div>
+                    <div className="solution-left-div">IP2 COMPACT dynamic <br /> traffic light</div>
 
-                    <div className="solution-left-div">API</div>
-
-                    <div className="solution-left-div">Project Management</div>
-
-                    <div className="solution-left-div last-div">Service and maintenance</div>
+                    <div className="solution-left-div">IP2 Recode</div>
 
                 </div>
 
@@ -57,11 +55,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/cached parking.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (21).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>Off-street <br /> parking</div>
+                                <div>IP2 XPERIENCE in | <br /> out | cashless</div>
 
                                 <div><FaArrowRightLong /></div>
 
@@ -75,11 +73,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/1.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (22).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>Booking</div>
+                                <div>IP2 STANDARD in | out | <br /> cashless | truck</div>
 
                                 <div><FaArrowRightLong /></div>
 
@@ -92,11 +90,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/2.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (23).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>Subscription Management</div>
+                                <div>IP2 COMPACT in | <br /> out | access</div>
 
                                 <div><FaArrowRightLong /></div>
 
@@ -109,11 +107,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/3.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (24).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>Ticketless <br /> parking for any <br /> type of location</div>
+                                <div>IP BARRIER Gate AS</div>
 
                                 <div><FaArrowRightLong /></div>
 
@@ -126,11 +124,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/4.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (25).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>License plate <br /> recognition</div>
+                                <div>IP BARRIER Gate S</div>
 
                                 <div><FaArrowRightLong /></div>
 
@@ -143,11 +141,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/5.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (26).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>Connecting <br /> mobile parking <br /> providers</div>
+                                <div>IP Pay</div>
 
                                 <div><FaArrowRightLong /></div>
 
@@ -160,11 +158,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/6.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (27).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>Corporate <br /> parking with <br /> FirmBase</div>
+                                <div>IP2 ACCESS complete</div>
 
                                 <div><FaArrowRightLong /></div>
 
@@ -177,11 +175,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/7.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (28).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>Community <br /> Parking</div>
+                                <div>IP2 ACCESS standard</div>
 
                                 <div><FaArrowRightLong /></div>
 
@@ -194,11 +192,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/8.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (29).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>IP Charging: <br /> Electric Vehicle <br /> Charging</div>
+                                <div>IP2 ACCESS small</div>
 
                                 <div><FaArrowRightLong /></div>
 
@@ -211,11 +209,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/16.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (30).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>Control room <br /> application: <br /> ControlBase</div>
+                                <div>IP ACCESS control</div>
 
                                 <div><FaArrowRightLong /></div>
 
@@ -228,11 +226,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/10.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (31).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>Intercom</div>
+                                <div>IP2 COMPACT dynamic <br /> traffic light</div>
 
                                 <div><FaArrowRightLong /></div>
 
@@ -245,83 +243,11 @@ const Hardware = () => {
 
                         <div className="solution-card">
 
-                            <img src="/public/images/11.png" alt="" className='solution-card-img' />
+                            <img src="/public/images/cached (32).jpeg" alt="" className='solution-card-img' />
 
                             <div className="solution-card-text">
 
-                                <div>Guidance</div>
-
-                                <div><FaArrowRightLong /></div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div className="solution-right-cards">
-
-                        <div className="solution-card">
-
-                            <img src="/public/images/12.png" alt="" className='solution-card-img' />
-
-                            <div className="solution-card-text">
-
-                                <div>Payment systems</div>
-
-                                <div><FaArrowRightLong /></div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div className="solution-right-cards">
-
-                        <div className="solution-card">
-
-                            <img src="/public/images/13.png" alt="" className='solution-card-img' />
-
-                            <div className="solution-card-text">
-
-                                <div>API</div>
-
-                                <div><FaArrowRightLong /></div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div className="solution-right-cards">
-
-                        <div className="solution-card">
-
-                            <img src="/public/images/14.png" alt="" className='solution-card-img' />
-
-                            <div className="solution-card-text">
-
-                                <div>Project <br /> management</div>
-
-                                <div><FaArrowRightLong /></div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div className="solution-right-cards">
-
-                        <div className="solution-card">
-
-                            <img src="/public/images/15.png" alt="" className='solution-card-img' />
-
-                            <div className="solution-card-text">
-
-                                <div>Service and <br /> maintenance</div>
+                                <div>IP2 Recode</div>
 
                                 <div><FaArrowRightLong /></div>
 
